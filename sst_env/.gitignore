@@ -1,0 +1,5 @@
+# created by virtualenv automatically
+*.nc
+__pycache__/
+*.pyc
+sst_env/
